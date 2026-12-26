@@ -1,39 +1,8 @@
-# Prism AI handbook
+# Bundled Prism AI handbook
 
-The canonical, maintained handbook for the current Prism AI Windows
-release. Use it to find setup instructions, workflow guides,
-troubleshooting, project information, and community resources.
-Release notes remain the source of truth for version-specific
-downloads and package details.
+This handbook belongs to the Prism AI copy in the web workspace. Use the [canonical Windows handbook](https://github.com/prismai-labs/Prism-Ai/tree/Main/docs) for current product guidance.
 
-> **New to Prism?** Start with the [first-session guide](first-session.md) for a safe orientation and a practical research-to-writing workflow. For short answers, see the [Prism AI FAQ](faq.md).
-
-## Get started
-
-| Guide | What it covers |
-|---|---|
-| [Your first Prism session](first-session.md) | Choose a workspace, try a small research-to-writing workflow, and share useful feedback |
-| [Prism AI FAQ](faq.md) | Product scope, live AI vs. preview, Ollama, privacy, citations, LaTeX, downloads, and troubleshooting |
-| [Install Prism AI](installation.md) | Download, install, configure, and troubleshoot the Windows applications |
-| [Use the browser workspace](browser-demo.md) | Explore projects, drafts, and live local AI with Ollama |
-| [Use local models with Ollama](local-models.md) | Configure local AI and check for connection issues |
-
-## Work in Prism
-
-| Guide | What it covers |
-|---|---|
-| [Research and Markdown](research-workflow.md) | Organize projects, sources, conversations, and notes in Prism Chat |
-| [LaTeX writing](latex-workflow.md) | Draft, revise, reference, and compile documents in Prism Studio |
-
-## Project resources
-
-- [Project structure and maintenance checks](PROJECT_STRUCTURE.md)
-- [Project overview and screenshots](../README.md)
-- [GitHub Releases](https://github.com/prismai-labs/Prism-Ai/releases)
-- [Development roadmap](../project/ROADMAP.md)
-- [Contributing guidelines](../CONTRIBUTING.md)
-- [GitHub Discussions](https://github.com/prismai-labs/Prism-Ai/discussions)
-- [Prism AI community on Reddit](https://www.reddit.com/r/PrismAIApp/)
+[First session](first-session.md) · [Installation](installation.md) · [Research workflow](research-workflow.md) · [LaTeX workflow](latex-workflow.md) · [Release index](releases/README.md)
 
 ## Repository maintenance
 
@@ -59,4 +28,3 @@ Prism AI is an early-stage project. Guides should distinguish tested behavior fr
 - [Good first issues](good-first-issues.md)
 - [Show HN launch draft and benchmark checklist](SHOW_HN_DRAFT.md)
 - [Historical v1.0.0 release notes](releases/v1.0.0.md)
-

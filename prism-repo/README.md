@@ -1,25 +1,8 @@
-# Prism AI
+# Prism AI — bundled repository copy
 
-A Windows research and writing workspace for Markdown, LaTeX, and AI.
+This directory contains a bundled Prism AI repository copy inside the web workspace. Its version-specific notes describe that copy. For the current Windows product and releases, use the [canonical Prism AI repository](https://github.com/prismai-labs/Prism-Ai).
 
-<p align="center">
-  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square"></a>
-  <a href="https://github.com/prismai-labs/Prism-Ai/actions/workflows/ci.yml"><img alt="CI status" src="https://img.shields.io/github/actions/workflow/status/prismai-labs/Prism-Ai/ci.yml?branch=Main&label=CI"></a>
-  <a href="https://www.instagram.com/prismhq.ai/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=flat-square&logo=Instagram&logoColor=white"></a>
-  <a href="https://www.reddit.com/r/PrismAIApp/"><img alt="Reddit community" src="https://img.shields.io/badge/Reddit-%23FF4500.svg?style=flat-square&logo=reddit&logoColor=white"></a>
-  <a href="https://discord.com/invite/JhuUjdX73k"><img alt="Join the PRISM AI Discord" src="https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?style=flat-square&logo=discord&logoColor=white"></a>
-  <a href="https://dev.to/prismaidev"><img alt="DEV Community" src="https://img.shields.io/badge/DEV.to-%230a0a0a.svg?style=flat-square&logo=devdotto&logoColor=white"></a>
-</p>
-
-<p align="center">
-  <img src="prism-banner.jpg" alt="Prism AI research and writing workspace" width="1200">
-</p>
-
-**Your research. Your writing. Your AI.**
-
-Prism AI brings research organization and academic writing into one Windows-first workflow. Use **Prism Chat** to organize projects and research notes, then use **Prism Studio** to develop LaTeX papers and presentations. Choose local AI with Ollama or configure a supported cloud provider with your own API key.
-
-[Latest Windows release](https://github.com/prismai-labs/Prism-Ai/releases/latest) · [Interactive browser demo](https://prismai-labs.github.io/Prism-Ai/browser-demo.html) · [Chat + Studio preview](https://prismai-labs.github.io/Prism-Ai/workspace.html) · [Installation guide](docs/installation.md) · [Handbook](docs/README.md) · [Changelog](CHANGELOG.md) · [Issues](https://github.com/prismai-labs/Prism-Ai/issues)
+[Windows releases](https://github.com/prismai-labs/Prism-Ai/releases) · [Bundled handbook](docs/README.md) · [Bundled release index](docs/releases/README.md)
 
 ## Get Prism AI for Windows
 
