@@ -1,5 +1,11 @@
 # Prism AI Web Workspace (`pr`)
 
+## Choose a starting point
+
+Open the [hosted web workspace](https://prismai-labs.github.io/pr/) to explore the browser interface. To change the interface locally, follow [Quick Start](#quick-start). For the packaged Windows applications, visit [Prism AI](https://github.com/prismai-labs/Prism-Ai).
+
+This repository contains the separate React and Vite web workspace. Changes here do not update the packaged Windows apps.
+
 **Interactive browser workspace and research/writing demo for Prism AI.**
 
 Built with React, TypeScript, and Vite, and published on GitHub Pages at [prismai-labs.github.io/pr](https://prismai-labs.github.io/pr/).
@@ -35,7 +41,6 @@ Open `http://localhost:3000` in your browser.
 | --- | --- |
 | `npm run dev` | Start the Vite dev server on port `3000` |
 | `npm run build` | Build production assets with Vite |
-| `npm run preview` | Preview the production build locally |
 | `npm run lint` | Run TypeScript type checking (`tsc --noEmit`) |
 | `npm run clean` | Remove build artifacts (`dist`, `server.js`) |
 
