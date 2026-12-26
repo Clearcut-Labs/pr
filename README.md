@@ -1,28 +1,19 @@
-# Prism AI Web Workspace (`pr`)
+# Prism AI Web Workspace
 
-## Choose a starting point
+**A React and Vite browser workspace for exploring the Prism research and writing interface.** Run it locally to work on the web UI or open the hosted demo without installing the Windows apps.
 
-Open the [hosted web workspace](https://prismai-labs.github.io/pr/) to explore the browser interface. To change the interface locally, follow [Quick Start](#quick-start). For the packaged Windows applications, visit [Prism AI](https://github.com/prismai-labs/Prism-Ai).
+[**Open the web demo**](https://prismai-labs.github.io/pr/) · [Run locally](#quick-start) · [Contribute](CONTRIBUTING.md) · [Prism AI for Windows](https://github.com/prismai-labs/Prism-Ai)
 
-This repository contains the separate React and Vite web workspace. Changes here do not update the packaged Windows apps.
+## What belongs here
 
-**Interactive browser workspace and research/writing demo for Prism AI.**
+| This repository | Related project |
+| --- | --- |
+| Browser interface and static deployment built with React, TypeScript and Vite | [Prism AI](https://github.com/prismai-labs/Prism-Ai) owns the Windows release and product handbook. |
+| Local web development and build commands | [Prism Docs](https://github.com/prismai-labs/prism-docs) links maintained guides. |
 
-Built with React, TypeScript, and Vite, and published on GitHub Pages at [prismai-labs.github.io/pr](https://prismai-labs.github.io/pr/).
+The web workspace is a separate project. Changes here do not update the packaged Windows applications.
 
-[Live Demo](https://prismai-labs.github.io/pr/) · [Main Prism AI Repo](https://github.com/prismai-labs/Prism-Ai) · [Prism AI Docs](https://github.com/prismai-labs/prism-docs)
-
----
-
-## Overview
-
-`prismai-labs/pr` provides a browser-accessible research and writing workspace interface for Prism AI. It lets you explore the web workspace UI locally or view the hosted GitHub Pages build without installing the full desktop stack.
-
-## Key Features
-
-- **Fast Vite + React Setup:** Instant hot module replacement during local development and TypeScript type checking (`npm run lint`).
-- **GitHub Pages Ready:** Configured for static/web deployment at `https://prismai-labs.github.io/pr/`.
-- **Ecosystem Connected:** Pairs alongside [Prism AI](https://github.com/prismai-labs/Prism-Ai), [Prism Zero](https://github.com/prismai-labs/prism-zero), and [Prism Git Panic](https://github.com/prismai-labs/prism-git-panic).
+Related projects include [Prism Zero](https://github.com/prismai-labs/prism-zero) and [Prism Git Panic](https://github.com/prismai-labs/prism-git-panic).
 
 ## Quick Start
 

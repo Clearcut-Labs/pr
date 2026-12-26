@@ -1,4 +1,6 @@
-# Prism AI releases
+# Bundled release index
+
+The entries below describe the releases documented in this copy. Check the [canonical releases page](https://github.com/prismai-labs/Prism-Ai/releases) for the latest published Windows build.
 
 ## Choose the right version
 
